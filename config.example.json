@@ -1,0 +1,5 @@
+{
+  "fromName": "送信者の表示名",
+  "fromAddress": "you@example.com",
+  "intervalSeconds": 5
+}

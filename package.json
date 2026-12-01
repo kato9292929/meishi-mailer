@@ -1,0 +1,33 @@
+{
+  "name": "meishi-mailer",
+  "version": "1.0.0",
+  "description": "名刺一覧のCSVから、差し込みメールを既存のGmailアカウントで送るCLI",
+  "scripts": {
+    "preview": "node bin/cli.js preview",
+    "send": "node bin/cli.js send",
+    "auth": "node bin/cli.js auth",
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kato9292929/meishi-mailer.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/kato9292929/meishi-mailer/issues"
+  },
+  "homepage": "https://github.com/kato9292929/meishi-mailer#readme",
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "csv-parse": "^7.0.3",
+    "googleapis": "^190.0.0",
+    "nodemailer": "^10.6.2"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
